@@ -85,6 +85,12 @@ Looking for an **entry-level or internship role in penetration testing / offensi
 
 <img src="https://assets.tryhackme.com/room-badges/fb3443646f36eb5e4d3d6d799f54cc69.png" width="120" alt="TryHackMe First Four badge" />
 
+🐧 **Metasploitable** — completed the Metasploitable room on TryHackMe.
+
+<a href="https://tryhackme.com/HasanLiaqat/badges/metasploitable?utm_campaign=social_share&utm_medium=social&utm_content=badge&utm_source=copy&sharerId=692efb855edbb40ce4f8e919">
+  <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/metasploit.png" width="150" alt="TryHackMe Metasploitable badge"/>
+</a>
+
 🔐 **Introduction to Cybersecurity** — Cisco certification, verified via Credly.
 
 <a href="https://www.credly.com/badges/edd3051a-0eaf-4179-9f9a-855b46a658f1/public_url">
