@@ -200,9 +200,11 @@ A console-based credential vault with master-password authentication and full CR
 🏆 Achievements & Badges
 <div align="center">
 Recognition	Details
-🕸️ OWASP Top 10	Completed the OWASP Top 10 room on TryHackMe
-🐧 Metasploitable	Completed the Metasploitable room on TryHackMe
-⚔️ Sword Apprentice	TryHackMe rank badge
+  <br/>
+  
+🕸️ OWASP Top 10	Completed the OWASP Top 10 room on TryHackMe<br/>
+🐧 Metasploitable	Completed the Metasploitable room on TryHackMe<br/>
+⚔️ Sword Apprentice	TryHackMe rank badge<br/>
 </div> <div align="center"> <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/owasptop10.png" width="150" alt="OWASP Top 10 badge" /> &nbsp;&nbsp; <a href="https://tryhackme.com/HasanLiaqat/badges/metasploitable"> <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/metasploit.png" width="150" alt="TryHackMe Metasploitable badge"/> </a> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/swordapprentice.png" width="150" alt="Sword Apprentice badge" /> </div>
 
 ---
