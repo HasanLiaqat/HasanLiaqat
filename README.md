@@ -1,11 +1,20 @@
-<div align="center">
+<div align="center"><a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=Cybersecurity+Student+%40+FAST+NUCES;Offensive+Security+%7C+Pentesting+%7C+CTF+Player;C%2B%2B+%7C+Python+%7C+Bash+%7C+Applied+Cryptography" alt="Typing SVG" />
+</a>
+<br/>
 
-# 👋 Hi, I'm Hasan Liaqat
+<br/>
 
-### Cybersecurity Student · Offensive Security Enthusiast · CTF Player
+<img src="https://img.shields.io/badge/FAST%20NUCES-Cybersecurity-6D28D9?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Focus-Offensive%20Security%20%7C%20CTFs-7C3AED?style=flat-square&labelColor=1a1a2e" />
 
-<a href="https://www.linkedin.com/in/hasanliaqat/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://hasanliaqat.github.io/"><img src="https://img.shields.io/badge/-Portfolio-000000?&style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<br/><br/>
+
+<a href="https://hasanliaqat.github.io/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f0c29" /></a>
+<a href="https://www.linkedin.com/in/hasanliaqat/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" /></a>
+<a href="https://github.com/HasanLiaqat"><img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0c29" /></a>
+
+<br/><br/>
 
 </div>
 
@@ -13,105 +22,239 @@
 
 ## 🎯 About Me
 
-I'm a **cybersecurity student at FAST NUCES** who learns by **building, breaking, and documenting** — not just reading theory. My work spans **CTF rooms**, **pentesting methodology**, and **applied cryptography**, all backed by writeups so you can see how I actually think through a problem.
+I'm a **cybersecurity student at FAST NUCES** who learns by **building, breaking, and documenting** — not just reading theory. My work spans **CTF rooms**, **pentesting methodology**, and **applied cryptography**, all backed by writeups so you can see how I actually think through a problem, not just the final answer.
+
+I build the tools I use to learn — a TCP port scanner in raw C++ Winsock, a password manager to understand credential storage, an online judge to understand how systems that run other people's code are architected and secured. Everything gets documented, because a lab is only useful if you can explain why it worked.
+
+```yaml
+role: Cybersecurity Student / Aspiring Penetration Tester
+current_focus: Offensive security fundamentals, CTF practice, applied crypto
+strengths: [Recon & Enumeration, Exploitation Basics, Documentation, C++ Systems Programming]
+philosophy: "Build it, break it, document it."
+```
+
+**🎯 Open To:**
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Entry--Level%20Pentesting%20Roles-8B5CF6?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Offensive%20Security%20Internships-7C3AED?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/CTF%20Teams-6D28D9?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Open%20Source%20Collaboration-4C1D95?style=flat-square&labelColor=1a1a2e" />
+
+</div>
 
 ---
 
-## 🚀 Objective
+## ⚙️ Tech Stack
 
-Looking for an **entry-level or internship role in penetration testing / offensive security**, where I can turn hands-on lab experience into real engagement work. I bring:
+<div align="center">
 
-- 🔓 CTF-driven exploitation practice (TryHackMe)
-- 📘 Documented pentesting methodology
-- 🔐 Applied cryptography implementation
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,py,bash,c&theme=dark" />
+
+**Offensive Security Tools**
+
+<img src="https://img.shields.io/badge/-Nmap-000000?&style=for-the-badge&logo=nmap&logoColor=white" />
+<img src="https://img.shields.io/badge/-Burp_Suite-FF6633?&style=for-the-badge&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/-Metasploit-000000?&style=for-the-badge&logo=metasploit&logoColor=white" />
+
+**Operating Systems**
+
+<img src="https://img.shields.io/badge/-Kali_Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white" />
+<img src="https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logo=linux&logoColor=black" />
+
+**Cloud & Tooling**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vim&theme=dark" />
+
+</div>
 
 ---
 
-## 🧠 Skills & Projects
+## 🔐 Security Expertise
 
-| Skill | Associated Project |
+<div align="center">
+
+| Domain | Proficiency | Details |
+|---|:---:|---|
+| **Reconnaissance & Enumeration** | ⭐⭐⭐⭐☆ | Nmap-based scanning, banner grabbing, service enumeration, plus a self-built C++ Winsock port scanner |
+| **Pentesting Methodology** | ⭐⭐⭐⭐☆ | Attack surface analysis, exploitation workflows, and remediation documented in a structured playbook |
+| **CTF & Vulnerability Analysis** | ⭐⭐⭐⭐☆ | TryHackMe room completions covering privilege escalation, exploitation, and OSINT-based flag hunting |
+| **Applied Cryptography** | ⭐⭐⭐⭐☆ | Hand-implemented XOR ciphers, Diffie-Hellman key exchange, and RSA in C++ |
+| **Web App Testing (fundamentals)** | ⭐⭐⭐☆☆ | Login bypass, basic injection, directory brute-forcing with Burp Suite |
+| **Linux Fundamentals** | ⭐⭐⭐⭐☆ | Kali-based workflows, privilege escalation basics |
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<details>
+<summary><b>🕸️ Penetration Testing Playbook</b></summary>
+<br/>
+
+A threat-informed penetration testing reference covering the full offensive security lifecycle.
+
+| Category | Details |
 |---|---|
-| **Attack surface analysis & pentesting methodology** | <a href="https://github.com/HasanLiaqat/penetration-testing-playbook">Penetration Testing Playbook</a> |
-| **CTF exploitation & vulnerability analysis** | <a href="https://github.com/HasanLiaqat/tryhackme-cybersecurity-labs">TryHackMe Cybersecurity Labs</a> |
-| **Applied cryptography (cipher implementation)** | <a href="https://github.com/HasanLiaqat/cpp-encryption-decryption-projects">C++ Encryption & Decryption Projects</a> |
-| **Network reconnaissance & socket programming (Winsock, TCP/IP)** | <a href="https://github.com/HasanLiaqat/cpp-port-scanner">C++ Port Scanner</a> |
-| **Classes & File Management (raw sockets, custom HTTP server)** | <a href="https://github.com/HasanLiaqat/online-judge-cpp">Online Judge (C++, from scratch)</a> |
-| **Authentication & credential storage design** | <a href="https://github.com/HasanLiaqat/cpp-password-manager">C++ Password Manager</a> |
+| **Stack** | Kali Linux, Nmap, Burp Suite, Metasploit, Markdown documentation |
+| **Scale** | End-to-end methodology reference (recon → exploitation → remediation) |
+| **Focus** | Structured, threat-informed workflows aligned with industry best practices |
+| **Security** | Attack surface analysis, exploitation technique documentation |
+| **Impact** | A reusable methodology reference rather than a one-off write-up |
+| **Repository** | [penetration-testing-playbook](https://github.com/HasanLiaqat/penetration-testing-playbook) |
+
+</details>
+
+<details>
+<summary><b>🚩 TryHackMe Cybersecurity Labs</b></summary>
+<br/>
+
+A structured collection of hands-on security lab write-ups and notes.
+
+| Category | Details |
+|---|---|
+| **Stack** | Linux, Networking Fundamentals, Web Exploitation, Privilege Escalation |
+| **Scale** | Multi-domain lab coverage across networking, web, and CTF challenges |
+| **Focus** | Reproducible, documented methodology per room |
+| **Security** | Privilege escalation, enumeration, and exploitation techniques |
+| **Impact** | Growing knowledge base capturing tools, techniques, and lessons learned |
+| **Repository** | [tryhackme-cybersecurity-labs](https://github.com/HasanLiaqat/tryhackme-cybersecurity-labs) |
+
+</details>
+
+<details>
+<summary><b>🔐 C++ Encryption & Decryption Projects</b></summary>
+<br/>
+
+A collection of cryptography implementations in modern C++, built from first principles.
+
+| Category | Details |
+|---|---|
+| **Stack** | C++, STL |
+| **Scale** | Multi-algorithm cipher suite |
+| **Focus** | XOR ciphers, Diffie-Hellman key exchange, RSA encryption |
+| **Security** | No external crypto libraries — implemented to internalize the underlying math |
+| **Impact** | Demonstrates applied cryptography fundamentals from the ground up |
+| **Repository** | [cpp-encryption-decryption-projects](https://github.com/HasanLiaqat/cpp-encryption-decryption-projects) |
+
+</details>
+
+<details>
+<summary><b>🌐 C++ Port Scanner</b></summary>
+<br/>
+
+A TCP port scanner built with the raw Winsock API to identify open ports on a target host.
+
+| Category | Details |
+|---|---|
+| **Stack** | C++, Winsock API, TCP/IP |
+| **Scale** | Single-target multi-port scan |
+| **Focus** | Network reconnaissance and socket-level programming |
+| **Security** | Foundational tool for enumeration during pentesting engagements |
+| **Impact** | Built to understand how scanning tools like Nmap work under the hood |
+| **Repository** | [cpp-port-scanner](https://github.com/HasanLiaqat/cpp-port-scanner) |
+
+</details>
+
+<details>
+<summary><b>⚙️ Online Judge Platform (C++)</b></summary>
+<br/>
+
+A full online judge system built from scratch in C++, including a custom HTTP server.
+
+| Category | Details |
+|---|---|
+| **Stack** | C++, Raw Sockets, Custom HTTP Server |
+| **Scale** | End-to-end submission and evaluation pipeline |
+| **Focus** | Class design, file management, and low-level networking |
+| **Security** | Sandboxed execution considerations for running untrusted submissions |
+| **Impact** | Deepened understanding of how judge/CI-style systems are architected |
+| **Repository** | [online-judge-cpp](https://github.com/HasanLiaqat/online-judge-cpp) |
+
+</details>
+
+<details>
+<summary><b>🔑 C++ Password Manager</b></summary>
+<br/>
+
+A console-based credential vault with master-password authentication and full CRUD operations.
+
+| Category | Details |
+|---|---|
+| **Stack** | C++ |
+| **Scale** | Single-user local credential store |
+| **Focus** | Authentication flow and credential storage design |
+| **Security** | Master-password gated access to stored credentials |
+| **Impact** | Practical exploration of how secrets management systems are built |
+| **Repository** | [cpp-password-manager](https://github.com/HasanLiaqat/cpp-password-manager) |
+
+</details>
 
 ---
- 
- **Techniques I'm actively practicing:**
 
-🔍 Reconnaissance & port scanning (Nmap, and my own C++ Winsock scanner)
-
-🗂️ Service enumeration & banner grabbing
-
-🐧 Linux fundamentals & privilege escalation basics
-
-🌐 Basic web app testing (login bypass, simple injection, directory brute-forcing)
-
-🕵️ OSINT for CTF flag-hunting
+🏆 Achievements & Badges
+<div align="center">
+Recognition	Details
+🕸️ OWASP Top 10	Completed the OWASP Top 10 room on TryHackMe
+🐧 Metasploitable	Completed the Metasploitable room on TryHackMe
+⚔️ Sword Apprentice	TryHackMe rank badge
+</div> <div align="center"> <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/owasptop10.png" width="150" alt="OWASP Top 10 badge" /> &nbsp;&nbsp; <a href="https://tryhackme.com/HasanLiaqat/badges/metasploitable"> <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/metasploit.png" width="150" alt="TryHackMe Metasploitable badge"/> </a> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/swordapprentice.png" width="150" alt="Sword Apprentice badge" /> </div>
 
 ---
 
-## 🛠️ Tools & Tech
+## 📈 Contribution Activity
 
-### 🎯 Offensive Security
-<div>
-    <img src="https://img.shields.io/badge/-Nmap-000000?&style=for-the-badge&logo=nmap&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Burp_Suite-FF6633?&style=for-the-badge&logo=burpsuite&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Metasploit-000000?&style=for-the-badge&logo=metasploit&logoColor=white" />
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HasanLiaqat&theme=react-dark&hide_border=true&bg_color=0d1117&color=A78BFA&line=8B5CF6&point=ffffff" width="100%"/>
+
 </div>
 
-### 💻 Operating Systems
-<div>
-    <img src="https://img.shields.io/badge/-Kali_Linux-557C94?&style=for-the-badge&logo=kalilinux&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Linux-FCC624?&style=for-the-badge&logo=linux&logoColor=black" />
-</div>
+---
 
-### ⚙️ Languages
-<div>
-    <img src="https://img.shields.io/badge/-C%2B%2B-00599C?&style=for-the-badge&logo=cplusplus&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Bash-4EAA25?&style=for-the-badge&logo=gnubash&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=python&logoColor=white" />
-</div>
+## 🎯 Current Focus
+
+```yaml
+current_focus:
+  learning:
+    - Privilege escalation techniques (Linux & Windows)
+    - Web application security fundamentals
+    - Network protocol internals
+  building:
+    - More C++ networking & security tooling
+    - Documented CTF writeups
+  exploring:
+    - OSINT methodology for reconnaissance
+    - Active Directory attack paths
+  open_to:
+    - Entry-level pentesting / offensive security roles
+    - Internships in cybersecurity
+    - CTF team collaboration
+```
 
 ---
 
-## 🏆 Achievements & Badges
+## 🤝 Connect With Me
 
-🎳 **First Four** — completed four TryHackMe rooms in my first week on the platform.
+<div align="center">
 
-<img src="https://assets.tryhackme.com/room-badges/fb3443646f36eb5e4d3d6d799f54cc69.png" width="120" alt="TryHackMe First Four badge" />
+<a href="https://www.linkedin.com/in/hasanliaqat/"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" /></a>
+<a href="https://github.com/HasanLiaqat"><img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white&labelColor=0f0c29" /></a>
+<a href="https://hasanliaqat.github.io/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f0c29" /></a>
 
-🐧 **Metasploitable** — completed the Metasploitable room on TryHackMe.
-
-<a href="https://tryhackme.com/HasanLiaqat/badges/metasploitable?utm_campaign=social_share&utm_medium=social&utm_content=badge&utm_source=copy&sharerId=692efb855edbb40ce4f8e919">
-  <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/metasploit.png" width="150" alt="TryHackMe Metasploitable badge"/>
-</a>
-
-🔐 **Introduction to Cybersecurity** — Cisco certification, verified via Credly.
-
-<a href="https://www.credly.com/badges/edd3051a-0eaf-4179-9f9a-855b46a658f1/public_url">
-  <img src="https://images.credly.com/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/linkedin_thumb_I2CS__1_.png" width="150" alt="Introduction to Cybersecurity - Cisco"/>
-</a>
-
----
-
-## 📌 Featured Projects
-
-- 🕸️ **[Penetration Testing Playbook](https://github.com/HasanLiaqat/penetration-testing-playbook)** — structured reference for threat-informed pentesting workflows
-- 🚩 **[TryHackMe Cybersecurity Labs](https://github.com/HasanLiaqat/tryhackme-cybersecurity-labs)** — CTF writeups and room solutions
-- 🔐 **[C++ Encryption & Decryption Projects](https://github.com/HasanLiaqat/cpp-encryption-decryption-projects)** — applied cryptography implementations
-- 🌐 **[C++ Port Scanner](https://github.com/HasanLiaqat/cpp-port-scanner)** — TCP port scanner built with the Winsock API to identify open ports on a target host
-- ⚙️ **[Online Judge Platform](https://github.com/HasanLiaqat/online-judge-cpp)** — full judge system built from scratch in C++
-- 🔑 **[C++ Password Manager](https://github.com/HasanLiaqat/cpp-password-manager)** — console-based credential vault with master-password auth and CRUD operations
+</div>
 
 ---
 
 <div align="center">
 
-**📫 Let's connect** — [LinkedIn](https://www.linkedin.com/in/hasanliaqat/) · [Portfolio](https://hasanliaqat.github.io/)
+*"The quieter you become, the more you are able to hear."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=150&section=footer" width="100%"/>
 
 </div>
