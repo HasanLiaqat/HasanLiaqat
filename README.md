@@ -24,12 +24,12 @@
 
 I'm a **cybersecurity student at FAST NUCES** who learns by **building, breaking, and documenting** — not just reading theory. My work spans **CTF rooms**, **pentesting methodology**, and **applied cryptography**, all backed by writeups so you can see how I actually think through a problem, not just the final answer.
 
-I build the tools I use to learn — a TCP port scanner in raw C++ Winsock, a password manager to understand credential storage, an online judge to understand how systems that run other people's code are architected and secured. Everything gets documented, because a lab is only useful if you can explain why it worked.
+I build the tools I use to learn — a TCP port scanner in raw C++ Winsock, a password manager to understand credential storage, an online judge to understand how systems that run other people's code are architected and secured. Most recently, I led the attack-and-hardening phase of a team secure-chat project: breaking a deliberately weak build with ARP-spoofing MITM and offline password cracking, then fixing it and re-testing. Everything gets documented, because a lab is only useful if you can explain why it worked.
 
 ```yaml
 role: Cybersecurity Student / Aspiring Penetration Tester
 current_focus: Offensive security fundamentals, CTF practice, applied crypto
-strengths: [Recon & Enumeration, Exploitation Basics, Documentation, C++ Systems Programming]
+strengths: [Recon & Enumeration, Exploitation Basics, Attack Simulation & Hardening, Documentation, C++ Systems Programming]
 philosophy: "Build it, break it, document it."
 ```
 
@@ -60,6 +60,7 @@ philosophy: "Build it, break it, document it."
 <img src="https://img.shields.io/badge/-Burp_Suite-FF6633?&style=for-the-badge&logo=burpsuite&logoColor=white" />
 <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/-Metasploit-000000?&style=for-the-badge&logo=metasploit&logoColor=white" />
+<img src="https://img.shields.io/badge/-Hashcat-FF6633?&style=for-the-badge&logoColor=white" />
 
 **Operating Systems**
 
@@ -84,6 +85,7 @@ philosophy: "Build it, break it, document it."
 | **Pentesting Methodology** | ⭐⭐⭐⭐☆ | Attack surface analysis, exploitation workflows, and remediation documented in a structured playbook |
 | **CTF & Vulnerability Analysis** | ⭐⭐⭐⭐☆ | TryHackMe room completions covering privilege escalation, exploitation, and OSINT-based flag hunting |
 | **Applied Cryptography** | ⭐⭐⭐⭐☆ | Hand-implemented XOR ciphers, Diffie-Hellman key exchange, and RSA in C++ |
+| **Attack Simulation & Hardening** | ⭐⭐⭐☆☆ | ARP-spoofing MITM, Wireshark analysis, Hashcat cracking, then fixes (authenticated DH, Argon2id, AES-GCM) with before/after re-tests |
 | **Web App Testing (fundamentals)** | ⭐⭐⭐☆☆ | Login bypass, basic injection, directory brute-forcing with Burp Suite |
 | **Linux Fundamentals** | ⭐⭐⭐⭐☆ | Kali-based workflows, privilege escalation basics |
 
@@ -92,6 +94,23 @@ philosophy: "Build it, break it, document it."
 ---
 
 ## 🚀 Featured Projects
+
+<details open>
+<summary><b>🛡️ Secure Chat System: Attack Simulation & Hardening</b></summary>
+<br/>
+
+A semester team project (CY2004): a Python client-server chat attacked in a deliberately weak baseline build, then hardened and re-tested. I led Phase D (attack simulation and hardening).
+
+| Category | Details |
+|---|---|
+| **Stack** | Python, `cryptography`, `argon2-cffi`, Wireshark, arpspoof, Hashcat, VMware |
+| **Attacks** | Brute-forced p = 23 Diffie-Hellman to recover the AES key; ARP-spoofing MITM; offline cracking of salted SHA-256 (3/3 recovered) |
+| **Hardening** | DH Group 14 + RSA-3072 PSS signed key exchange, Argon2id password storage, AES-256-GCM |
+| **Results** | Untrusted server key rejected, tampered ciphertext rejected (`InvalidTag`), intercepted payloads unreadable, guessing slowed from ~5,087 H/s to a few H/s |
+| **Limits** | ARP spoofing still possible, server-only authentication, weak passwords still fall |
+| **Repository** | [secure-chat-system](https://github.com/HasanLiaqat/secure-chat-system) |
+
+</details>
 
 <details>
 <summary><b>🕸️ Penetration Testing Playbook</b></summary>
@@ -197,15 +216,27 @@ A console-based credential vault with master-password authentication and full CR
 
 ---
 
-🏆 Achievements & Badges
+## 🏆 Achievements & Badges
+
 <div align="center">
-Recognition	Details
-  <br/>
-  
-🕸️ OWASP Top 10	Completed the OWASP Top 10 room on TryHackMe<br/>
-🐧 Metasploitable	Completed the Metasploitable room on TryHackMe<br/>
-⚔️ Sword Apprentice	TryHackMe rank badge<br/>
-</div> <div align="center"> <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/owasptop10.png" width="150" alt="OWASP Top 10 badge" /> &nbsp;&nbsp; <a href="https://tryhackme.com/HasanLiaqat/badges/metasploitable"> <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/metasploit.png" width="150" alt="TryHackMe Metasploitable badge"/> </a> &nbsp;&nbsp; <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/swordapprentice.png" width="150" alt="Sword Apprentice badge" /> </div>
+
+| Recognition | Details |
+|---|---|
+| 🕸️ **OWASP Top 10** | Completed the OWASP Top 10 room on TryHackMe |
+| 🐧 **Metasploitable** | Completed the Metasploitable room on TryHackMe |
+| ⚔️ **Sword Apprentice** | TryHackMe rank badge |
+
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/owasptop10.png" width="150" alt="OWASP Top 10 badge" />
+  &nbsp;&nbsp;
+  <a href="https://tryhackme.com/HasanLiaqat/badges/metasploitable">
+    <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/metasploit.png" width="150" alt="TryHackMe Metasploitable badge"/>
+  </a>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/HasanLiaqat/HasanLiaqat/main/assets/swordapprentice.png" width="150" alt="Sword Apprentice badge" />
+</div>
 
 ---
 
@@ -233,6 +264,7 @@ current_focus:
   exploring:
     - OSINT methodology for reconnaissance
     - Active Directory attack paths
+    - Network-level defenses against ARP spoofing and rate-limiting for auth systems
   open_to:
     - Entry-level pentesting / offensive security roles
     - Internships in cybersecurity
