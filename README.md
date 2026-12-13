@@ -1,12 +1,12 @@
 <div align="center"><a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=Cybersecurity+Student+%40+FAST+NUCES;Offensive+Security+%7C+Pentesting+%7C+CTF+Player;C%2B%2B+%7C+Python+%7C+Bash+%7C+Applied+Cryptography" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=Cybersecurity+Student+%40+FAST+NUCES;Bug+Bounty+Hunter+%7C+VDP+Researcher;Offensive+Security+%7C+Pentesting+%7C+CTF+Player" alt="Typing SVG" />
 </a>
 <br/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/FAST%20NUCES-Cybersecurity-6D28D9?style=flat-square&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Focus-Offensive%20Security%20%7C%20CTFs-7C3AED?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Focus-Bug%20Bounty%20%7C%20Offensive%20Security-7C3AED?style=flat-square&labelColor=1a1a2e" />
 
 <br/><br/>
 
@@ -22,14 +22,14 @@
 
 ## 🎯 About Me
 
-I'm a **cybersecurity student at FAST NUCES** who learns by **building, breaking, and documenting** — not just reading theory. My work spans **CTF rooms**, **pentesting methodology**, and **applied cryptography**, all backed by writeups so you can see how I actually think through a problem, not just the final answer.
+I'm a **cybersecurity student at FAST NUCES** who learns by **building, breaking, and documenting** — not just reading theory. Over the past few months that's moved past the classroom: I'm actively hunting vulnerabilities across Intigriti, HackerOne, and BugChase, and reporting directly to vendors through their own vulnerability disclosure programs — mostly chasing broken access control, SSRF, and the business-logic flaws that don't show up in an automated scan, only in the docs and the error messages if you're willing to read them closer than the people who wrote them.
 
-I build the tools I use to learn — a TCP port scanner in raw C++ Winsock, a password manager to understand credential storage, an online judge to understand how systems that run other people's code are architected and secured. Most recently, I led the attack-and-hardening phase of a team secure-chat project: breaking a deliberately weak build with ARP-spoofing MITM and offline password cracking, then fixing it and re-testing. Everything gets documented, because a lab is only useful if you can explain why it worked.
+I also build the tools I use to learn — a TCP port scanner in raw C++ Winsock, a password manager to understand credential storage, an online judge to understand how systems that run other people's code are architected and secured. Most recently, I led the attack-and-hardening phase of a team secure-chat project: breaking a deliberately weak build with ARP-spoofing MITM and offline password cracking, then fixing it and re-testing. Everything gets documented, because a lab — or a finding — is only useful if you can explain why it worked.
 
 ```yaml
-role: Cybersecurity Student / Aspiring Penetration Tester
-current_focus: Offensive security fundamentals, CTF practice, applied crypto
-strengths: [Recon & Enumeration, Exploitation Basics, Attack Simulation & Hardening, Documentation, C++ Systems Programming]
+role: Cybersecurity Student / Bug Bounty Hunter / Aspiring Penetration Tester
+current_focus: Live VDP hunting, offensive security fundamentals, applied crypto
+strengths: [API Security, Business Logic Testing, Access Control (IDOR/BOLA), SSRF, Recon & Enumeration, Documentation, C++ Systems Programming]
 philosophy: "Build it, break it, document it."
 ```
 
@@ -39,10 +39,30 @@ philosophy: "Build it, break it, document it."
 
 <img src="https://img.shields.io/badge/Entry--Level%20Pentesting%20Roles-8B5CF6?style=flat-square&labelColor=1a1a2e" />
 <img src="https://img.shields.io/badge/Offensive%20Security%20Internships-7C3AED?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Bug%20Bounty%20Collaboration-6D28D9?style=flat-square&labelColor=1a1a2e" />
 <img src="https://img.shields.io/badge/CTF%20Teams-6D28D9?style=flat-square&labelColor=1a1a2e" />
 <img src="https://img.shields.io/badge/Open%20Source%20Collaboration-4C1D95?style=flat-square&labelColor=1a1a2e" />
 
 </div>
+
+---
+
+## 🕵️ Security Research & Vulnerability Disclosure
+
+I report real vulnerabilities directly to vendors — through public bug bounty platforms and through programs' own VDP contacts. The write-up below covers general methodology; specific findings are shared publicly only once a vendor has fixed the issue and cleared disclosure.
+
+<div align="center">
+
+| Platform | Activity |
+|---|---|
+| **Intigriti** | Active researcher — reports across multiple programs |
+| **HackerOne** | Active researcher |
+| **BugChase** | Active researcher — ranked on the platform leaderboard |
+| **Direct VDPs** | Reports submitted directly to vendor security contacts (coordinated disclosure) |
+
+</div>
+
+**What I actually look for:** broken access control (IDOR/BOLA), server-side request forgery, documentation-vs-reality mismatches in API specs, and business-logic flaws — the kind of bug you find by reading an error message or an anti-gaming policy more carefully than the engineers who wrote it did, not by throwing a scanner at an endpoint.
 
 ---
 
@@ -81,12 +101,13 @@ philosophy: "Build it, break it, document it."
 
 | Domain | Proficiency | Details |
 |---|:---:|---|
-| **Reconnaissance & Enumeration** | ⭐⭐⭐⭐☆ | Nmap-based scanning, banner grabbing, service enumeration, plus a self-built C++ Winsock port scanner |
+| **Bug Bounty / VDP Research** | ⭐⭐⭐⭐☆ | Live API security testing across Intigriti, HackerOne, and BugChase — access control, SSRF, and business-logic flaws, reported through coordinated disclosure |
+| **Reconnaissance & Enumeration** | ⭐⭐⭐⭐☆ | Nmap-based scanning, banner grabbing, service/subdomain enumeration, plus a self-built C++ Winsock port scanner |
 | **Pentesting Methodology** | ⭐⭐⭐⭐☆ | Attack surface analysis, exploitation workflows, and remediation documented in a structured playbook |
 | **CTF & Vulnerability Analysis** | ⭐⭐⭐⭐☆ | TryHackMe room completions covering privilege escalation, exploitation, and OSINT-based flag hunting |
 | **Applied Cryptography** | ⭐⭐⭐⭐☆ | Hand-implemented XOR ciphers, Diffie-Hellman key exchange, and RSA in C++ |
 | **Attack Simulation & Hardening** | ⭐⭐⭐☆☆ | ARP-spoofing MITM, Wireshark analysis, Hashcat cracking, then fixes (authenticated DH, Argon2id, AES-GCM) with before/after re-tests |
-| **Web App Testing (fundamentals)** | ⭐⭐⭐☆☆ | Login bypass, basic injection, directory brute-forcing with Burp Suite |
+| **Web App & API Testing** | ⭐⭐⭐⭐☆ | Login bypass, IDOR/BOLA, SSRF, API schema (OpenAPI/JSON-RPC) analysis, directory brute-forcing with Burp Suite |
 | **Linux Fundamentals** | ⭐⭐⭐⭐☆ | Kali-based workflows, privilege escalation basics |
 
 </div>
@@ -222,6 +243,7 @@ A console-based credential vault with master-password authentication and full CR
 
 | Recognition | Details |
 |---|---|
+| 🎖️ **BugChase Leaderboard** | Ranked researcher on BugChase's platform leaderboard |
 | 🕸️ **OWASP Top 10** | Completed the OWASP Top 10 room on TryHackMe |
 | 🐧 **Metasploitable** | Completed the Metasploitable room on TryHackMe |
 | ⚔️ **Sword Apprentice** | TryHackMe rank badge |
@@ -244,6 +266,9 @@ A console-based credential vault with master-password authentication and full CR
 
 ```yaml
 current_focus:
+  hunting:
+    - Live reports across Intigriti, HackerOne, and BugChase
+    - Direct VDP disclosure to vendors (API security, SSRF, business logic)
   learning:
     - Privilege escalation techniques (Linux & Windows)
     - Web application security fundamentals
@@ -258,6 +283,7 @@ current_focus:
   open_to:
     - Entry-level pentesting / offensive security roles
     - Internships in cybersecurity
+    - Bug bounty collaboration
     - CTF team collaboration
 ```
 
